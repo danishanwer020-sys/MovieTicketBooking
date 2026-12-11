@@ -1,0 +1,258 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #141414;
+    color: #fff;
+}
+
+header {
+    background: #080808;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h2 {
+    color: #e50914;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #eee;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e50914;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background:
+        linear-gradient(to bottom, rgba(0,0,0,.35), #141414),
+        linear-gradient(120deg, #333, #111);
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #e50914;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-btn:hover,
+button:hover {
+    background: #b20710;
+}
+
+.heading {
+    margin: 35px 5% 20px;
+    font-size: 25px;
+}
+
+.filters {
+    display: flex;
+    gap: 15px;
+    margin: 20px 5%;
+    flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+    padding: 13px;
+    background: #242424;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+}
+
+.filters input {
+    flex: 1;
+    min-width: 200px;
+}
+
+#movieCount {
+    margin: 0 5%;
+    color: #aaa;
+}
+
+.movie-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 25px;
+    padding: 20px 5%;
+}
+
+.movie-card {
+    background: #202020;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    border: 1px solid #333;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+    border-color: #e50914;
+}
+
+.movie-poster {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    background: #292929;
+}
+
+.movie-info {
+    padding: 15px;
+}
+
+.movie-card h3 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.movie-card p {
+    color: #bbb;
+    margin: 7px 0;
+    font-size: 13px;
+}
+
+button {
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    margin-top: 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+#showContainer {
+    margin: 20px 5%;
+    padding: 25px;
+    background: #202020;
+    border-radius: 8px;
+}
+
+.show-card {
+    padding: 18px 0;
+    border-bottom: 1px solid #444;
+}
+
+.show-card h3 {
+    color: #e50914;
+}
+
+footer {
+    text-align: center;
+    background: #080808;
+    padding: 25px;
+    margin-top: 50px;
+    color: #aaa;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .movie-poster {
+        height: 250px;
+    }
+}
+
+.screen {
+    text-align: center;
+    background: #eee;
+    color: #111;
+    padding: 10px;
+    margin: 25px auto;
+    width: 70%;
+    border-radius: 50%;
+}
+
+.seat-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin: 25px 0;
+}
+
+.seat {
+    background: #333;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.seat input {
+    accent-color: #e50914;
+}
+
+.seat:has(input:checked) {
+    background: #e50914;
+}
+
+.booking-user {
+    margin: 20px 0;
+}
+
+.booking-user input {
+    padding: 10px;
+    background: #222;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+}
+
+.success-box {
+    text-align: center;
+    padding: 30px;
+}
+
+.success-box h2 {
+    color: #e50914;
+    margin-bottom: 20px;
+}
